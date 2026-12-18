@@ -9,13 +9,6 @@
 ▸ Music, films and good design
 
 <br>
-
-*currently preparing for placements and building cool things*
-<br>
-Ps - Halted development because of hiring season in my college, I hope I get a job soon.
-
-<br>
-
 check out : [Whisp](https://github.com/TanayBhomia/Whisp) | [Deep Dive](https://tanaybhomia.github.io/DeepDive/) 
 <br>
 
