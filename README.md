@@ -8,8 +8,8 @@
 ▸ Building Whisp — a distraction-free notes app    
 ▸ Music, films and good design
 
-<br>
-check out : [Whisp](https://github.com/TanayBhomia/Whisp) | [Deep Dive](https://tanaybhomia.github.io/DeepDive/) 
-<br>
+
+check out : [Whisp](https://tanaybhomia.github.io/Whisp/) | [Deep Dive](https://tanaybhomia.github.io/DeepDive/)
+
 
 [Support Me 🗣️](https://tanaybhomia.github.io/donate.html)
